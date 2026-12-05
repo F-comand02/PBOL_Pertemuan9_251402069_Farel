@@ -1,4 +1,4 @@
-��# 🐾 Galeri Hewan — Praktikum PBOL Pertemuan 9
+# 🐾 Galeri Hewan — Praktikum PBOL Pertemuan 9
 
 **Aplikasi desktop interaktif berbasis Java Swing (`JFrame`) untuk menampilkan galeri hewan lengkap dengan menu bar, event mouse, tombol sapaan, dan konfirmasi keluar.**
 
