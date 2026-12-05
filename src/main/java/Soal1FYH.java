@@ -18,10 +18,10 @@ import java.awt.image.BufferedImage;
 import java.io.File;
 
 // Ini Class utama mewarisi JFrame agar objek ini langsung bertindak sebagai jendela aplikasi
-public class GaleriHewan extends JFrame {
+public class Soal1FYH extends JFrame {
 
     // Aku inikan Konstruktor dipakai untuk menyiapkan seluruh tampilan dan event saat jendela pertama kali dibuat
-    public GaleriHewan() {
+    public Soal1FYH() {
         // Untuk ngatur judul jendela sesuai ketentuan soal agar muncul di title bar
         setTitle("Galeri Hewan");
         // Untuk netapkan ukuran awal jendela 750x480 piksel sesuai spesifikasi
@@ -95,7 +95,7 @@ public class GaleriHewan extends JFrame {
                         + "Hamster: Ciittt Cittt!";
                 // Kalau ini tampilan dialog informasi berjudul Sapaan Terkirim dengan pesan yang sudah disusun
                 JOptionPane.showMessageDialog(
-                        GaleriHewan.this,
+                        Soal1FYH.this,
                         pesan,
                         "Sapaan Terkirim",
                         JOptionPane.INFORMATION_MESSAGE
@@ -137,7 +137,7 @@ public class GaleriHewan extends JFrame {
             @Override
             public void actionPerformed(ActionEvent e) {
                 // Ini kita gunakan untuk nampilkan pesan standar sesuai contoh pada gambar ketentuan soal
-                JOptionPane.showMessageDialog(GaleriHewan.this, "Semua hewan senang disapa olehmu!");
+                JOptionPane.showMessageDialog(Soal1FYH.this, "Semua hewan senang disapa olehmu!");
             }
         });
 
@@ -182,7 +182,7 @@ public class GaleriHewan extends JFrame {
                         + "\u2022 Klik tombol 'Sapa Mereka!' di bagian bawah untuk menyapa semuanya.";
                 // Ini nampilkan dialog informasi dengan judul Petunjuk
                 JOptionPane.showMessageDialog(
-                        GaleriHewan.this,
+                        Soal1FYH.this,
                         petunjuk,
                         "Petunjuk",
                         JOptionPane.INFORMATION_MESSAGE
@@ -276,7 +276,7 @@ public class GaleriHewan extends JFrame {
             public void actionPerformed(ActionEvent e) {
                 // Saya buat nampilkan informasi singkat mengenai hewan yang diklik kanan
                 JOptionPane.showMessageDialog(
-                        GaleriHewan.this,
+                        Soal1FYH.this,
                         faktaSingkat,
                         "Info " + namaHewan,
                         JOptionPane.INFORMATION_MESSAGE
@@ -429,7 +429,7 @@ public class GaleriHewan extends JFrame {
             @Override
             public void run() {
                 // Objek jendela GaleriHewan
-                GaleriHewan aplikasi = new GaleriHewan();
+                Soal1FYH aplikasi = new Soal1FYH();
                 // Untuk nampilkan jendela aplikasi ke layar pengguna
                 aplikasi.setVisible(true);
             }
